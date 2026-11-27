@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 25px;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor {
+    background-color: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.grupo {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #334155;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+input.invalido {
+    border-color: #dc2626;
+    background-color: #fef2f2;
+}
+
+
+input.valido {
+    border-color: #16a34a;
+    background-color: #f0fdf4;
+}
+
+.mensaje {
+    display: block;
+    font-size: 12px;
+    margin-top: 5px;
+    min-height: 15px;
+}
+
+.mensaje.error {
+    color: #dc2626;
+}
+
+.mensaje.correcto {
+    color: #16a34a;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+#resultado {
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#resultado.exito {
+    color: #16a34a;
+}
+
+#resultado.fallo {
+    color: #dc2626;
+}
