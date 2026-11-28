@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tareas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Mi lista de tareas</h1>
+
+        <form id="formulario">
+            <input type="text" id="tarea" placeholder="Escribe una tarea...">
+
+            <button type="submit">Agregar</button>
+        </form>
+
+        <div class="resumen">
+            <div>
+                Pendientes:
+                <strong id="totalPendientes">0</strong>
+            </div>
+
+            <div>
+                Realizadas:
+                <strong id="totalRealizadas">0</strong>
+            </div>
+        </div>
+
+        <h3>Tareas pendientes</h3>
+        <ul id="pendientes"></ul>
+
+        <h3>Tareas realizadas</h3>
+        <ul id="realizadas"></ul>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
